@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google-Like Search</title>
+    <style>
+        /* Center the page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Styling the search container */
+        .search-container {
+            text-align: center;
+        }
+
+        /* Styling the search input box */
+        .search-bar {
+            width: 500px;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 50px;
+            border: 1px solid #dcdcdc;
+            margin-top: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Styling the submit button */
+        .search-button {
+            padding: 12px 30px;
+            font-size: 16px;
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .search-button:hover {
+            background-color: #357ae8;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <h1>Search GitHub</h1>
+        <form action="https://getform.io/f/ayvqedyb" method="POST">
+            <input class="search-bar" type="text" name="query" placeholder="Search GitHub..." required>
+            <br>
+            <button type="submit" class="search-button">Search</button>
+        </form>
+    </div>
+
+</body>
+</html>
